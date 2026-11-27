@@ -20,8 +20,6 @@ Job sites (scraper)  ->  Azure Storage (raw CSV)  ->  Azure Databricks
 | Gold | `jobscope_dbx.gold` | `fact_jobs`, `dim_company`, `dim_location`, `dim_role`, `dim_date`, `bridge_job_skill`, views `vw_jobs`, `vw_job_skills`, `vw_skill_demand` | Star schema and reporting views |
 | AI | `jobscope_dbx.ai` | `job_documents`, `job_skills` | Ready-to-use tables for embeddings and retrieval |
 
-![Gold layer ERD](docs/erd.png)
-
 ## Repository structure
 
 ```
